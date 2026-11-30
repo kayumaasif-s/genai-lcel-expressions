@@ -48,7 +48,7 @@ print(result)
 
 ```
 ### OUTPUT:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc2051bb-a362-46a3-a832-304feeb1f24d" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/f558cdb2-3a92-4511-afdb-4b70ca9a43c9" />
 
 ### RESULT:
 Thus, a modernized declarative LangChain Expression Language (LCEL) application pipeline successfully accepted multiple custom prompt constraints to dynamically generate contextually accurate recipes, satisfying all code validation constraints with masked API keys.
